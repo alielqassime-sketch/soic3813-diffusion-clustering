@@ -1,0 +1,10 @@
+# datasets are not redistributed (see README)
+data/
+*.zip
+# large outputs that can be regenerated
+results/*/masks_FULL/
+tables/
+figures/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
